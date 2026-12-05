@@ -1,0 +1,569 @@
+/* ==========================================================================
+   Kursmaterial – gemensam stil
+   ========================================================================== */
+
+:root {
+  /* Neutrala färger (alla textkombinationer uppfyller WCAG AA, de flesta AAA) */
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --border: #dde3ec;
+  --border-strong: #c3ccd9;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --navy: #0f1b33;
+  --navy-2: #1b2b4b;
+
+  /* Kursens accentfärg – skrivs över per kurs nedan */
+  --accent: #3730a3;        /* mörk – bakgrund bakom vit text */
+  --accent-text: #4338ca;   /* text/ikoner på vit bakgrund */
+  --accent-soft: #eef0ff;   /* ljus tonad bakgrund */
+  --accent-border: #c7cbfa;
+
+  /* Examinerande uppgifter markeras extra */
+  --exam: #9a3412;
+  --exam-soft: #fff4ed;
+  --exam-border: #fdc9a8;
+
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 4px 14px rgba(15, 23, 42, .05);
+  --shadow-hover: 0 2px 4px rgba(15, 23, 42, .08), 0 10px 28px rgba(15, 23, 42, .10);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --maxw: 72rem;
+  --header-h: 3.75rem;
+}
+
+/* Kursteman */
+.tema-it {
+  --accent: #115e59;
+  --accent-text: #0f766e;
+  --accent-soft: #e8f6f4;
+  --accent-border: #a7ddd5;
+}
+.tema-webb {
+  --accent: #3730a3;
+  --accent-text: #4338ca;
+  --accent-soft: #eef0ff;
+  --accent-border: #c7cbfa;
+}
+.tema-server {
+  --accent: #9f1239;
+  --accent-text: #be123c;
+  --accent-soft: #fff0f3;
+  --accent-border: #fbc2cf;
+}
+
+/* --------------------------------------------------------------------------
+   Grund
+   -------------------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 1rem);
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a { color: var(--accent-text); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.015em; margin: 0; }
+
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem; top: -4rem;
+  background: var(--surface);
+  color: var(--text);
+  padding: .6rem 1rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-hover);
+  z-index: 100;
+  font-weight: 600;
+}
+.skip-link:focus { top: 1rem; }
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* --------------------------------------------------------------------------
+   Toppfält
+   -------------------------------------------------------------------------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  background: rgba(15, 27, 51, .96);
+  backdrop-filter: saturate(140%) blur(8px);
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+.topbar .wrap {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2rem; height: 2rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #5eead4, #818cf8 55%, #fb7185);
+  color: var(--navy);
+}
+.brand-mark .icon { width: 1.1rem; height: 1.1rem; stroke-width: 2.4; }
+
+.topnav {
+  margin-left: auto;
+  display: flex;
+  gap: .25rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.topnav::-webkit-scrollbar { display: none; }
+.topnav a {
+  color: #dbe3f0;
+  text-decoration: none;
+  font-size: .95rem;
+  font-weight: 500;
+  padding: .45rem .8rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.topnav a:hover { background: rgba(255, 255, 255, .1); color: #fff; }
+.topnav a[aria-current="page"] { background: #fff; color: var(--navy); }
+.topnav a:focus-visible { outline-color: #fff; }
+
+@media (max-width: 40rem) {
+  .brand-text { display: none; }
+  .topnav {
+    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+  .topnav a { font-size: .9rem; padding: .4rem .7rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------------- */
+.hero {
+  color: #fff;
+  background:
+    radial-gradient(60rem 30rem at 110% -20%, rgba(255, 255, 255, .14), transparent 60%),
+    radial-gradient(40rem 20rem at -10% 120%, rgba(0, 0, 0, .18), transparent 60%),
+    var(--accent);
+  padding: 3rem 0 4.5rem;
+}
+.hero--start {
+  background:
+    radial-gradient(50rem 26rem at 100% 0%, rgba(129, 140, 248, .30), transparent 60%),
+    radial-gradient(40rem 22rem at 0% 100%, rgba(45, 212, 191, .22), transparent 60%),
+    var(--navy);
+  padding: 4rem 0 5.5rem;
+}
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  font-size: .95rem;
+  color: rgba(255, 255, 255, .85);
+}
+.breadcrumb li + li::before { content: "/"; margin-right: .4rem; opacity: .7; }
+.breadcrumb a { color: #fff; }
+.breadcrumb a:focus-visible { outline-color: #fff; }
+
+.hero h1 {
+  font-size: clamp(1.6rem, 6.2vw, 3rem);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.hero-lead {
+  max-width: 46rem;
+  margin: .9rem 0 0;
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, .92);
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.5rem;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .3rem .8rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .22);
+  font-size: .9rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+main { padding-bottom: 4rem; }
+.lift { margin-top: -2.75rem; }
+
+/* --------------------------------------------------------------------------
+   Startsida – kurskort
+   -------------------------------------------------------------------------- */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.25rem;
+}
+.course-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.course-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.course-card::before {
+  content: "";
+  height: .45rem;
+  background: var(--accent);
+}
+.course-card-body { padding: 1.5rem 1.5rem 1.25rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+.course-icon {
+  display: grid;
+  place-items: center;
+  width: 3rem; height: 3rem;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.course-icon .icon { width: 1.6rem; height: 1.6rem; }
+.course-card h2 { font-size: 1.35rem; }
+.course-card h2 a { color: var(--text); text-decoration: none; }
+.course-card h2 a::after { content: ""; position: absolute; inset: 0; }
+.course-card h2 a:focus-visible { outline: none; }
+.course-card:focus-within { outline: 3px solid var(--accent-text); outline-offset: 3px; }
+.course-card p { margin: 0; color: var(--text-muted); }
+.course-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .9rem 1.5rem;
+  border-top: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: .95rem;
+  color: var(--text-muted);
+}
+.course-card-foot .go {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  font-weight: 700;
+  color: var(--accent-text);
+}
+
+/* --------------------------------------------------------------------------
+   Kurssida – innehållsförteckning
+   -------------------------------------------------------------------------- */
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.toc { padding: 1.5rem; }
+.toc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1rem;
+  margin-bottom: 1.1rem;
+}
+.toc-head h2 { font-size: 1.3rem; display: flex; align-items: center; gap: .5rem; }
+.toc-head h2 .icon { color: var(--accent-text); }
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: .75rem;
+}
+.toc-list a {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  height: 100%;
+  padding: .8rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .15s ease, background .15s ease;
+}
+.toc-list a:hover { border-color: var(--accent-border); background: var(--accent-soft); }
+.toc-num {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem; height: 2.25rem;
+  border-radius: 9px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1rem;
+}
+.toc-text { display: flex; flex-direction: column; min-width: 0; }
+.toc-title { font-weight: 650; line-height: 1.3; }
+.toc-count { font-size: .85rem; color: var(--text-muted); }
+
+/* Knappar */
+.btn-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 600;
+  padding: .45rem .85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover { border-color: var(--accent-text); color: var(--accent-text); }
+.btn .icon { width: 1.05em; height: 1.05em; }
+
+/* --------------------------------------------------------------------------
+   Moduler
+   -------------------------------------------------------------------------- */
+.modules { display: grid; gap: 1.5rem; margin-top: 2rem; }
+
+.module { overflow: hidden; }
+.module-head {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.4rem 1.5rem 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+.module-badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem; height: 3rem;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+.module-eyebrow {
+  margin: 0;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.module-head h2 { font-size: 1.45rem; margin-top: .1rem; }
+.module-desc { margin: .4rem 0 0; color: var(--text-muted); }
+.module-top {
+  margin-left: auto;
+  flex: none;
+  font-size: .88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-top: .25rem;
+}
+
+.sections { padding: 1rem 1.5rem 1.5rem; display: grid; gap: .6rem; }
+
+/* Vikbara delar */
+.fold {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.fold[open] { border-color: var(--accent-border); box-shadow: 0 0 0 3px var(--accent-soft); }
+.fold summary {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  padding: .8rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  border-radius: var(--radius-sm);
+  user-select: none;
+}
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary:hover { background: var(--surface-2); }
+.fold-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.25rem; height: 2.25rem;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+.fold-title { font-weight: 650; font-size: 1.05rem; }
+.fold-count {
+  margin-left: auto;
+  font-size: .82rem;
+  font-weight: 700;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+  white-space: nowrap;
+}
+.fold-count.is-empty {
+  background: var(--surface-2);
+  color: var(--text-muted);
+  border-color: var(--border);
+}
+.chev { color: var(--text-muted); transition: transform .2s ease; }
+.fold[open] .chev { transform: rotate(90deg); }
+
+/* Examinerande uppgifter */
+.fold--exam .fold-icon { background: var(--exam-soft); color: var(--exam); }
+.fold--exam[open] { border-color: var(--exam-border); box-shadow: 0 0 0 3px var(--exam-soft); }
+.fold--exam .fold-count:not(.is-empty) { background: var(--exam-soft); color: var(--exam); border-color: var(--exam-border); }
+
+.fold-body { padding: .25rem 1rem 1rem 4.05rem; }
+.fold-empty { margin: 0; color: var(--text-muted); font-style: italic; font-size: .97rem; }
+
+.links { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.links a {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: .65rem .85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .15s ease, background .15s ease;
+}
+.links a:hover { border-color: var(--accent-border); background: var(--accent-soft); }
+.link-main { display: flex; flex-direction: column; min-width: 0; }
+.link-title { font-weight: 600; color: var(--accent-text); }
+.links a:hover .link-title { text-decoration: underline; }
+.link-desc { font-size: .93rem; color: var(--text-muted); }
+.link-host { font-size: .8rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.links .ext { margin-left: auto; margin-top: .2rem; color: var(--text-muted); width: 1.05rem; height: 1.05rem; }
+
+@media (max-width: 40rem) {
+  body { font-size: 1rem; }
+  .module-head { padding: 1.1rem 1rem 1rem; gap: .8rem; }
+  .module-badge { width: 2.5rem; height: 2.5rem; font-size: 1.1rem; border-radius: 10px; }
+  .module-head h2 { font-size: 1.25rem; }
+  .toc-list { gap: .5rem; }
+  .toc-list a { padding: .6rem .8rem; }
+  .toc-num { width: 2rem; height: 2rem; }
+  .hero { padding: 2rem 0 4rem; }
+  .module-top { display: none; }
+  .sections { padding: .9rem 1rem 1.1rem; }
+  .fold-body { padding: .25rem .85rem .9rem; }
+  .toc { padding: 1.15rem; }
+}
+
+/* --------------------------------------------------------------------------
+   Sidfot
+   -------------------------------------------------------------------------- */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 1.75rem 0;
+  color: var(--text-muted);
+  font-size: .92rem;
+}
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
+
+.notice {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--exam-soft);
+  border: 1px solid var(--exam-border);
+  color: var(--text);
+}
+
+/* --------------------------------------------------------------------------
+   Utskrift – visa allt öppet
+   -------------------------------------------------------------------------- */
+@media print {
+  .topbar, .btn-row, .module-top, .skip-link, .site-footer { display: none !important; }
+  body { background: #fff; }
+  .hero { background: none; color: #000; padding: 1rem 0; }
+  .hero-lead, .breadcrumb, .breadcrumb a, .pill { color: #000; }
+  .lift { margin-top: 0; }
+  .panel, .fold { box-shadow: none; break-inside: avoid; }
+  .links a::after { content: " (" attr(href) ")"; font-size: .8rem; color: #444; }
+}
