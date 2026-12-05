@@ -43,3 +43,11 @@ beror det nästan alltid på ett saknat eller extra kommatecken.
 2. Kopiera en kurssida (t.ex. `webbutveckling-1.html`), ändra `data-kurs`, rubriken och sökvägen till datafilen.
    Färgtema väljs med klassen på `<body>`: `tema-it` (grön), `tema-webb` (blå) eller `tema-server` (röd).
 3. Lägg till kursen i menyn (`<nav class="topnav">`) på alla sidor och som kort på `index.html`.
+
+## Om ändringar inte syns
+
+Webbläsare och GitHub sparar filerna en stund (upp till ca 10 minuter). Alla CSS- och JS-filer
+länkas därför med ett versionsnummer, t.ex. `assets/js/kurs.js?v=2`.
+
+Ändrar du något som måste synas direkt, eller ändrar du i `kurs.js` eller `style.css`, räknar du upp
+numret (`?v=2` → `?v=3`) i alla HTML-filer. Då hämtar alla besökare de nya filerna med en gång.
