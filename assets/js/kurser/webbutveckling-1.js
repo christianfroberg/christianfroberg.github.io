@@ -9,7 +9,7 @@
          { titel: "Fördjupning", url: "https://...", beskrivning: "Valfri kort text" }
        ],
 
-   Delrubriker:  teori, powerpoints, videor, ovningsuppgifter,
+   Delrubriker:  teori, powerpoints, videor, referenser, ovningsuppgifter,
                  traningsuppgifter, examinerande
    Ny modul:     kopiera ett helt modul-block { ... } och ändra titeln.
    Ordningen i filen = ordningen på sidan. Numreringen sker automatiskt.
@@ -29,6 +29,7 @@ window.KURSER["webbutveckling-1"] = {
       ],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -39,6 +40,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -49,6 +51,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -59,6 +62,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -69,6 +73,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -79,6 +84,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -89,6 +95,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -99,6 +106,7 @@ window.KURSER["webbutveckling-1"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []

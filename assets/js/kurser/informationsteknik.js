@@ -9,7 +9,7 @@
          { titel: "Fördjupning", url: "https://...", beskrivning: "Valfri kort text" }
        ],
 
-   Delrubriker:  teori, powerpoints, videor, ovningsuppgifter,
+   Delrubriker:  teori, powerpoints, videor, referenser, ovningsuppgifter,
                  traningsuppgifter, examinerande
    Ny modul:     kopiera ett helt modul-block { ... } och ändra titeln.
    Ordningen i filen = ordningen på sidan. Numreringen sker automatiskt.
@@ -28,6 +28,7 @@ window.KURSER["informationsteknik"] = {
       ],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -38,6 +39,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -48,6 +50,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -58,6 +61,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -68,6 +72,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -78,6 +83,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []
@@ -88,6 +94,7 @@ window.KURSER["informationsteknik"] = {
       teori: [],
       powerpoints: [],
       videor: [],
+      referenser: [],
       ovningsuppgifter: [],
       traningsuppgifter: [],
       examinerande: []

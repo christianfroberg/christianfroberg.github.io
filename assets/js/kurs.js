@@ -11,6 +11,7 @@
     { nyckel: "teori",             namn: "Teori",                  ikon: "bok" },
     { nyckel: "powerpoints",       namn: "PowerPoints",            ikon: "bildspel" },
     { nyckel: "videor",            namn: "Videor",                 ikon: "video" },
+    { nyckel: "referenser",        namn: "Referenser",             ikon: "referens" },
     { nyckel: "ovningsuppgifter",  namn: "Övningsuppgifter",       ikon: "penna" },
     { nyckel: "traningsuppgifter", namn: "Träningsuppgifter",      ikon: "mal" },
     { nyckel: "examinerande",      namn: "Examinerande uppgifter", ikon: "exam", exam: true }
@@ -20,6 +21,7 @@
     bok: '<path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H9a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5h-5A1.5 1.5 0 0 1 3 16z"/><path d="M21 5.5A1.5 1.5 0 0 0 19.5 4H15a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5h5A1.5 1.5 0 0 0 21 16z"/>',
     bildspel: '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8M8 12l2.5-3 2 2L15 8"/>',
     video: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.2v5.6l4.8-2.8z"/>',
+    referens: '<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/>',
     penna: '<path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M14.5 7.5l3 3"/>',
     mal: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
     exam: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2.8h6v3H9z"/><path d="M9 13.5l2 2 4-4.5"/>',

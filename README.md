@@ -27,7 +27,7 @@ teori: [
 ],
 ```
 
-Delrubrikerna är `teori`, `powerpoints`, `videor`, `ovningsuppgifter`, `traningsuppgifter` och `examinerande`.
+Delrubrikerna är `teori`, `powerpoints`, `videor`, `referenser`, `ovningsuppgifter`, `traningsuppgifter` och `examinerande`.
 En tom lista `[]` visas som "Inget material upplagt ännu".
 
 - **Ny modul:** kopiera ett helt `{ ... }`-block i `moduler`, och ändra titel och beskrivning. Numreringen sker automatiskt.
