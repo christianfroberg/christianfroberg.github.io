@@ -22,8 +22,8 @@ window.KURSER["webbutveckling-1"] = {
   beskrivning: "Planera, bygga och publicera webbplatser med HTML och CSS – med fokus på struktur, design, tillgänglighet och god kodstandard.",
   moduler: [
     {
-      titel: "Introduktion till webben",
-      beskrivning: "Hur webben fungerar: klient, server, webbläsare och utvecklingsverktyg.",
+      titel: "Webbens funktion",
+      beskrivning: "",
       teori: [
         { titel: "Exempellänk – byt ut mot ditt eget material", url: "https://developer.mozilla.org/" }
       ],
@@ -35,8 +35,8 @@ window.KURSER["webbutveckling-1"] = {
       examinerande: []
     },
     {
-      titel: "HTML – struktur och semantik",
-      beskrivning: "Element, attribut, dokumentstruktur och semantiska taggar.",
+      titel: "HTML",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -46,8 +46,8 @@ window.KURSER["webbutveckling-1"] = {
       examinerande: []
     },
     {
-      titel: "CSS – formgivning",
-      beskrivning: "Selektorer, färger, typografi, boxmodellen och kaskaden.",
+      titel: "CSS-grund",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -57,8 +57,8 @@ window.KURSER["webbutveckling-1"] = {
       examinerande: []
     },
     {
-      titel: "Layout med Flexbox och Grid",
-      beskrivning: "Moderna tekniker för att placera innehåll på sidan.",
+      titel: "Responsiv layout",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -68,8 +68,8 @@ window.KURSER["webbutveckling-1"] = {
       examinerande: []
     },
     {
-      titel: "Responsiv design",
-      beskrivning: "Mediafrågor, flexibla bilder och mobilen först.",
+      titel: "JavaScript och DOM",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -79,30 +79,8 @@ window.KURSER["webbutveckling-1"] = {
       examinerande: []
     },
     {
-      titel: "Tillgänglighet och användbarhet",
-      beskrivning: "WCAG, kontraster, alternativtexter och tangentbordsnavigering.",
-      teori: [],
-      powerpoints: [],
-      videor: [],
-      referenser: [],
-      ovningsuppgifter: [],
-      traningsuppgifter: [],
-      examinerande: []
-    },
-    {
-      titel: "Publicering och versionshantering",
-      beskrivning: "Git, GitHub och att lägga ut en webbplats på nätet.",
-      teori: [],
-      powerpoints: [],
-      videor: [],
-      referenser: [],
-      ovningsuppgifter: [],
-      traningsuppgifter: [],
-      examinerande: []
-    },
-    {
-      titel: "Slutprojekt",
-      beskrivning: "Planera, bygga, validera och publicera en egen webbplats.",
+      titel: "Projekt och kvalitet",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
