@@ -22,8 +22,8 @@ window.KURSER["webbserverprogrammering-1"] = {
   beskrivning: "Skapa dynamiska webbapplikationer som körs på servern – med formulär, databaser, inloggning och säkerhet.",
   moduler: [
     {
-      titel: "Introduktion – klient, server och HTTP",
-      beskrivning: "Hur en förfrågan går från webbläsaren till servern och tillbaka.",
+      titel: "Server och PHP",
+      beskrivning: "",
       teori: [
         { titel: "Exempellänk – byt ut mot ditt eget material", url: "https://developer.mozilla.org/" }
       ],
@@ -35,8 +35,8 @@ window.KURSER["webbserverprogrammering-1"] = {
       examinerande: []
     },
     {
-      titel: "Grunder i serverprogrammering",
-      beskrivning: "Utvecklingsmiljö, variabler, villkor, loopar och funktioner på servern.",
+      titel: "State och datalagring",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -46,41 +46,8 @@ window.KURSER["webbserverprogrammering-1"] = {
       examinerande: []
     },
     {
-      titel: "Formulär och datahantering",
-      beskrivning: "GET och POST, validering och att ta emot data från användaren.",
-      teori: [],
-      powerpoints: [],
-      videor: [],
-      referenser: [],
-      ovningsuppgifter: [],
-      traningsuppgifter: [],
-      examinerande: []
-    },
-    {
-      titel: "Databaser och SQL",
-      beskrivning: "Tabeller, relationer och att hämta och spara data från en webbapplikation.",
-      teori: [],
-      powerpoints: [],
-      videor: [],
-      referenser: [],
-      ovningsuppgifter: [],
-      traningsuppgifter: [],
-      examinerande: []
-    },
-    {
-      titel: "Sessioner, cookies och inloggning",
-      beskrivning: "Att hålla reda på användare och bygga ett inloggningssystem.",
-      teori: [],
-      powerpoints: [],
-      videor: [],
-      referenser: [],
-      ovningsuppgifter: [],
-      traningsuppgifter: [],
-      examinerande: []
-    },
-    {
-      titel: "Säkerhet i webbapplikationer",
-      beskrivning: "SQL-injektion, XSS, lösenordshashning och säker hantering av data.",
+      titel: "Permanent datalagring",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -91,7 +58,7 @@ window.KURSER["webbserverprogrammering-1"] = {
     },
     {
       titel: "Slutprojekt",
-      beskrivning: "Planera och bygga en egen dynamisk webbapplikation.",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],

@@ -21,8 +21,8 @@ window.KURSER["informationsteknik"] = {
   beskrivning: "Grundläggande kunskaper om datorer, nätverk och informationssäkerhet – och om hur digital teknik påverkar individ och samhälle.",
   moduler: [
     {
-      titel: "Introduktion till informationsteknik",
-      beskrivning: "Vad är IT? Begrepp, historik och kursens upplägg.",
+      titel: "Grund",
+      beskrivning: "",
       teori: [
         { titel: "Exempellänk – byt ut mot ditt eget material", url: "https://www.skolverket.se/" }
       ],
@@ -34,8 +34,8 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Datorns uppbyggnad",
-      beskrivning: "Processor, minne, lagring och hur komponenterna samverkar.",
+      titel: "Digitalisering",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -45,8 +45,8 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Operativsystem och programvara",
-      beskrivning: "Operativsystemets uppgifter, filsystem och olika typer av program.",
+      titel: "Hårdvara",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -56,8 +56,8 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Datarepresentation",
-      beskrivning: "Binära och hexadecimala tal, text, bild och ljud i digital form.",
+      titel: "Operativsystem",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -67,8 +67,8 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Nätverk och internet",
-      beskrivning: "IP-adresser, protokoll, DNS och hur data tar sig fram på internet.",
+      titel: "Människa och system",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -78,8 +78,8 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Informationssäkerhet",
-      beskrivning: "Hot, risker, lösenord, kryptering och säkert beteende.",
+      titel: "IT-infrastruktur",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
@@ -89,8 +89,63 @@ window.KURSER["informationsteknik"] = {
       examinerande: []
     },
     {
-      titel: "Digitalisering, etik och samhälle",
-      beskrivning: "Hur IT påverkar arbetsliv, integritet, miljö och demokrati.",
+      titel: "Nätverkssimulering",
+      beskrivning: "",
+      teori: [],
+      powerpoints: [],
+      videor: [],
+      referenser: [],
+      ovningsuppgifter: [],
+      traningsuppgifter: [],
+      examinerande: []
+    },
+    {
+      titel: "Lagring",
+      beskrivning: "",
+      teori: [],
+      powerpoints: [],
+      videor: [],
+      referenser: [],
+      ovningsuppgifter: [],
+      traningsuppgifter: [],
+      examinerande: []
+    },
+    {
+      titel: "Programmerbar hårdvara",
+      beskrivning: "",
+      teori: [],
+      powerpoints: [],
+      videor: [],
+      referenser: [],
+      ovningsuppgifter: [],
+      traningsuppgifter: [],
+      examinerande: []
+    },
+    {
+      titel: "IT-säkerhet",
+      beskrivning: "",
+      teori: [],
+      powerpoints: [],
+      videor: [],
+      referenser: [],
+      ovningsuppgifter: [],
+      traningsuppgifter: [],
+      examinerande: []
+    },
+    {
+      titel: "Felsökning",
+      beskrivning: "",
+      teori: [],
+      powerpoints: [],
+      videor: [],
+      referenser: [],
+      ovningsuppgifter: [],
+      traningsuppgifter: [],
+      examinerande: []
+    },
+    {
+      titel: "Projekt",
+      beskrivning: "",
       teori: [],
       powerpoints: [],
       videor: [],
